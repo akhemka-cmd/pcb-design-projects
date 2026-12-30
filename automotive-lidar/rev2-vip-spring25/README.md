@@ -2,6 +2,10 @@
 
 Rev 2 of the Georgia Tech VIP Automotive LiDAR hardware — a complete Altium Designer redesign of the [Rev 1 KiCad hardware](../rev1-sprite-hardware/).
 
+![Top side of the Fall 2026 board](docs/board-top-fall26.png)
+
+*Fall 2026 revision, top side, rendered from the Altium layout. The source files in this folder are from Spring 2025.*
+
 ## Boards & subsystems
 
 | File | Contents |

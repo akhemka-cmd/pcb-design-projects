@@ -2,6 +2,10 @@
 
 A 4-layer BMS board (112 × 84 mm) built around the TI BQ76952 battery monitor, designed in KiCad.
 
+![Top side of the BMS board](docs/board-top.png)
+
+*Top side, rendered from the KiCad layout.*
+
 ## Main parts
 
 - **Monitor / protection:** BQ76952, with cell balancing connector and two cell NTC inputs
