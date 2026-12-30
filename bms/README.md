@@ -16,5 +16,6 @@ A 4-layer BMS board (112 × 84 mm) built around the TI BQ76952 battery monitor, 
 
 ## Files
 
+- `kicad/*.kicad_sch` – schematics: top level, power path, AFE, MCU, power + CAN
 - `kicad/bms.kicad_pro` – project settings and net classes
 - `kicad/bms.kicad_pcb` – board layout (KiCad 10)
