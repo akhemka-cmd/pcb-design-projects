@@ -1,0 +1,260 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "31c8efd0-9168-4562-b781-77950dd724da")
+	(paper "A4")
+	(title_block
+		(title "8S Li-ion BMS with CAN - top level")
+		(date "2026-11-01")
+		(rev "A")
+		(company "Arnav Khemka")
+		(comment 1 "BQ76952 AFE + STM32G431 host + SN65HVD230 CAN, 4S-8S, 20A continuous target")
+	)
+	(lib_symbols)
+	(text "Nets cross sheets via global labels. GND = BATT- = AFE VSS. See README.md for bring-up order and safety notes."
+		(exclude_from_sim no)
+		(at 25.4 167.56 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "3083e38f-3743-482d-ba9b-77b689fddc33")
+	)
+	(text "BQ76952 monitor/protector, cell sense filters, thermistors, host I/O"
+		(exclude_from_sim no)
+		(at 106.68 80.01 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "3bd58e74-d5bc-4a48-a3e6-e9572fc812a5")
+	)
+	(text "STM32G431 host: I2C to AFE, FDCAN, SWD, status LEDs"
+		(exclude_from_sim no)
+		(at 106.68 110.49 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "76597e77-d823-43ab-a7bc-cefaef308332")
+	)
+	(text "LMR36510 3.3V buck from pack, SN65HVD230 CAN transceiver"
+		(exclude_from_sim no)
+		(at 106.68 140.97 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "84949c25-5d2a-44b2-b299-ed6680b49e08")
+	)
+	(text "Battery input, fuse, back-to-back high-side NFETs, predischarge, low-side shunt"
+		(exclude_from_sim no)
+		(at 106.68 49.53 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "a22800a4-1253-494f-b20f-96a349ea52bb")
+	)
+	(sheet
+		(at 25.4 71.12)
+		(size 76.2 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0242e23d-fb53-4196-896c-637d01e776c8")
+		(property "Sheetname" "AFE"
+			(at 25.4 70.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "afe.kicad_sch"
+			(at 25.4 87.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "bms"
+				(path "/31c8efd0-9168-4562-b781-77950dd724da"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 40.64)
+		(size 76.2 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0e7b02ef-3ae0-42fc-9d7f-9f59ff0f224b")
+		(property "Sheetname" "Power Path"
+			(at 25.4 39.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_path.kicad_sch"
+			(at 25.4 56.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "bms"
+				(path "/31c8efd0-9168-4562-b781-77950dd724da"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 101.6)
+		(size 76.2 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2b228d1a-c0cd-47e4-be9a-7fc192704f11")
+		(property "Sheetname" "MCU"
+			(at 25.4 100.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 25.4 117.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "bms"
+				(path "/31c8efd0-9168-4562-b781-77950dd724da"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 132.08)
+		(size 76.2 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fcdac9e2-aff8-41b1-96cc-c5fb0be4c4dc")
+		(property "Sheetname" "Power + CAN"
+			(at 25.4 131.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_can.kicad_sch"
+			(at 25.4 148.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "bms"
+				(path "/31c8efd0-9168-4562-b781-77950dd724da"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
